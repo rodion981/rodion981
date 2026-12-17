@@ -1,0 +1,89 @@
+{
+  "username": "rodion981",
+  "name": "RODION",
+  "role": "Engineer building Home Assistant integrations",
+  "location": "Kyiv, Ukraine",
+  "photo": { "file": "avatar.png", "mode": "logo", "crop": null },
+  "about": [
+    ["Build commute alerts for suburban trains", "Dec 16, 2026"],
+    ["Explore SVG animation for dashboard cards", "Dec 15, 2026"],
+    ["Ship ha-energy-outages v2.7.1", "Oct 30, 2026"],
+    ["Join GitHub", "Dec 04, 2020"]
+  ],
+  "stack": [
+    "Home Assistant",
+    "Python",
+    "JavaScript",
+    "Node.js",
+    "Docker",
+    "Proxmox",
+    "Linux",
+    "Git",
+    "MQTT",
+    "Zigbee",
+    "ESPHome",
+    "MariaDB",
+    "FastAPI",
+    "GitHub",
+    "Jellyfin",
+    "Obsidian"
+  ],
+  "projects": [
+    {
+      "name": "ha-ukrzaliznytsia",
+      "url": "https://github.com/rodion981/ha-ukrzaliznytsia",
+      "description": "Track suburban train departures and changes on your commute.",
+      "language": "Python",
+      "tags": ["Home Assistant", "Rail"]
+    },
+    {
+      "name": "ha-energy-outages",
+      "url": "https://github.com/rodion981/ha-energy-outages",
+      "description": "See upcoming power cuts for your region and outage group in Ukraine.",
+      "language": "Python",
+      "tags": ["Home Assistant", "Energy"]
+    },
+    {
+      "name": "ha-netbird",
+      "url": "https://github.com/rodion981/ha-netbird",
+      "description": "Monitor NetBird Cloud peers from Home Assistant with read-only access.",
+      "language": "Python",
+      "tags": ["Networking", "NetBird"]
+    },
+    {
+      "name": "jellyfin-quality-badges",
+      "url": "https://github.com/rodion981/jellyfin-quality-badges",
+      "description": "Add configurable video quality badges to Jellyfin Web via JellyFrame.",
+      "language": "JavaScript",
+      "tags": ["Jellyfin", "Media"]
+    }
+  ],
+  "links": {
+    "Instagram": "https://www.instagram.com/ukrainian_armed_forces/",
+    "GitHub": "https://github.com/rodion981",
+    "LinkedIn": "https://www.linkedin.com/in/rodion-kurylenko-tech",
+    "Email": "mailto:r.kurylenko.tech@gmail.com"
+  },
+  "light": [
+    "#FBF3EC",
+    "#EAD3CC",
+    "#1E0B0C",
+    "#7A5E5A",
+    "#F1E2DD",
+    "#F7C6BF",
+    "#F08A80",
+    "#E1141A",
+    "#9A0B10"
+  ],
+  "dark": [
+    "#140A0B",
+    "#2E1A1C",
+    "#FBF3EC",
+    "#A98F8B",
+    "#24100F",
+    "#5A0D12",
+    "#9A1218",
+    "#E1141A",
+    "#FF5A5E"
+  ]
+}
