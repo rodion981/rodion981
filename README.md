@@ -4,9 +4,9 @@
 
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/stack-dark.svg"><img src="./profile/cards/stack-light.svg" width="100%" alt="Home Assistant, Python, JavaScript, Node.js, Docker, Proxmox, Linux, Git, MQTT, Zigbee, ESPHome, MariaDB, FastAPI, GitHub, Jellyfin, Obsidian"></picture></p>
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/stats-dark.svg"><img src="./profile/cards/stats-light.svg" width="49%" alt="Sample data. Commits 382, PRs 24, Issues 13, Stars 52, Repos 8"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/languages-dark.svg"><img src="./profile/cards/languages-light.svg" width="49%" alt="Sample data. Languages by bytes: Python 54%, JavaScript 23%, TypeScript 13%, Shell 7%, CSS 3%"></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/stats-dark.svg"><img src="./profile/cards/stats-light.svg" width="49%" alt="Commits 427, PRs 58, Issues 2, Stars 10, Repos 9"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/languages-dark.svg"><img src="./profile/cards/languages-light.svg" width="49%" alt="Languages by bytes: Python 97%, JavaScript 3%"></picture></p>
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/streak-dark.svg"><img src="./profile/cards/streak-light.svg" width="100%" alt="Sample data. Contributions 1083 2025-01-01 / 2025-12-31, Current 1 12-31 / 12-31, Longest 32 07-06 / 08-06"></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/streak-dark.svg"><img src="./profile/cards/streak-light.svg" width="100%" alt="Contributions 521 2025-12-14 / 2026-12-17, Current 1 12-17 / 12-17, Longest 11 09-19 / 09-29"></picture></p>
 
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/projects-dark.svg"><img src="./profile/cards/projects-light.svg" width="100%" alt="Selected projects"></picture></p>
 
