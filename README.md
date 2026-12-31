@@ -6,7 +6,7 @@
 
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/stats-dark.svg"><img src="./profile/cards/stats-light.svg" width="49%" alt="Commits 441, PRs 62, Issues 2, Stars 41, Repos 10"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/languages-dark.svg"><img src="./profile/cards/languages-light.svg" width="49%" alt="Languages by bytes: Python 94%, JavaScript 6%"></picture></p>
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/streak-dark.svg"><img src="./profile/cards/streak-light.svg" width="100%" alt="Contributions 541 2025-12-28 / 2026-12-30, Current 0 No active days, Longest 11 09-19 / 09-29"></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/streak-dark.svg"><img src="./profile/cards/streak-light.svg" width="100%" alt="Contributions 541 2025-12-28 / 2026-12-31, Current 0 No active days, Longest 11 09-19 / 09-29"></picture></p>
 
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/projects-dark.svg"><img src="./profile/cards/projects-light.svg" width="100%" alt="Selected projects"></picture></p>
 
